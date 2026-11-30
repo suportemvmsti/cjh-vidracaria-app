@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.20",
-  "apk": "https://raw.githubusercontent.com/suportemvmsti/cjh-vidracaria-app/main/apk/CJH-Vidracaria-v1.0.20.apk",
-  "notas": "• Aviso de versão nova pelo próprio app\n• Correção da área mínima no orçamento\n• Voltar retorna para a tela de onde você veio"
+  "versionCode": 21,
+  "versionName": "1.0.21",
+  "apk": "https://raw.githubusercontent.com/suportemvmsti/cjh-vidracaria-app/main/apk/CJH-Vidracaria-v1.0.21.apk",
+  "notas": "• Orçamento por projeto pronto: digite o vão e o app calcula vidro, perfis, ferragens e mão de obra\n• Desenho das peças com furos e recortes, no app e no PDF\n• Lista de material, pedido ao fornecedor e plano de corte da chapa com sobras\n• Andamento da obra com aviso ao cliente e termo de garantia assinado\n• Lembretes no celular: visitas, orçamentos sem resposta, revisões, contas e parcelas\n• Contas a pagar e parcelamento do saldo\n• Rota das visitas, atalhos no ícone, widget da tela inicial e visual renovado"
 }
